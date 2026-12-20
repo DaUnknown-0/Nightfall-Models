@@ -6,7 +6,8 @@ from the release of this repository whose tag matches its built-in catalogue, an
 against the size and SHA-256 listed there (`catalog.json` here, tag = catalogue version).
 
 Maps: `skeld`, `mira`, `polus`, `airship`, `fungle`, `museum`, `wald`, `park`, `graveyard`, `villa`,
-`train`.
+`train`. From `v6` on also the map variants `villa_large`, `wintermanor`, `amberhive`, `amberhive_2f`
+(both floors in one package), `krampusmarket`, `glacier` and `polarwinter`.
 
 Every package is built by a script from the map's measured floor plan. All textures are generated;
 no sprite, texture or photograph of the game is inside.

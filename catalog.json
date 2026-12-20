@@ -1,5 +1,5 @@
 {
- "tag": "v5",
+ "tag": "v6",
  "files": [
   {
    "name": "skeld.nf2",
@@ -48,13 +48,48 @@
   },
   {
    "name": "villa.nf2",
-   "size": 32991798,
-   "sha256": "29cf238e534bc2d28bb07d0604ecfa0d525e80af5b2d9df077b872494c23f029"
+   "size": 32606918,
+   "sha256": "2d13040460e3a6f1bb3b6e8c440bbf586a85ca56f69114eadea07e3ef5594471"
   },
   {
    "name": "train.nf2",
    "size": 19369391,
    "sha256": "a7686f1935ca01d7219ddd54f1ccac202d078da171b46b8cf9f308b13fc14e0e"
+  },
+  {
+   "name": "villa_large.nf2",
+   "size": 36969398,
+   "sha256": "40dcd3f44015c9353efeae49fbfdc4ad3b5cff11e21215afc8795f26160298d9"
+  },
+  {
+   "name": "wintermanor.nf2",
+   "size": 37298583,
+   "sha256": "1cb419d92410d3cbb5809a1ecf3bc6a34fd0adc142b884d7eaa9304b9a0ff6a3"
+  },
+  {
+   "name": "amberhive.nf2",
+   "size": 35882108,
+   "sha256": "41af160a0a5decda0ebb97c982fdd3be79a581a1b944b98290f9784fc7789740"
+  },
+  {
+   "name": "amberhive_2f.nf2",
+   "size": 37090989,
+   "sha256": "2b9c262d63f599eabe48c53eb70d7fc0b63c2ac5de247edefb62b0de61c2564b"
+  },
+  {
+   "name": "krampusmarket.nf2",
+   "size": 29128408,
+   "sha256": "dd2dbc5f93b4c78abd9a7807d3930835c3581007f49bc89da4d650488577eaae"
+  },
+  {
+   "name": "glacier.nf2",
+   "size": 30553404,
+   "sha256": "b69eb5bc9396ba6aa9db0b5f2dc1c30160ce7840b52615958cf21f426d804272"
+  },
+  {
+   "name": "polarwinter.nf2",
+   "size": 21942079,
+   "sha256": "4aa0b20bf978938dbfcaaa94cf9a64fe6963d5bf1c277197ff647e226daedf02"
   }
  ]
 }

@@ -1,25 +1,25 @@
 {
- "tag": "v6",
+ "tag": "v7",
  "files": [
   {
    "name": "skeld.nf2",
-   "size": 38775229,
-   "sha256": "c5e5747a2c9cdd4e726d23f13c4956022fad9de9736ec770e6d3d6e3f5de31fa"
+   "size": 37659876,
+   "sha256": "6b32ad66540332b3c699adf8a063ad59afbd343efd9093c02a3c171f4710e4e1"
   },
   {
    "name": "mira.nf2",
-   "size": 37386313,
-   "sha256": "2d1d0ec3407e2b91e211305bdb191601d0aa720aaa03a82f759abb79e3eb9473"
+   "size": 33823397,
+   "sha256": "1422412bcbeb15d0850212c7e92d40360d76861c818312aec6572c47b369d2b5"
   },
   {
    "name": "polus.nf2",
-   "size": 32661585,
-   "sha256": "903fff0be9442023102a2e98108a7b7871ffa4cd8e9c18a7876ed97637b7b71a"
+   "size": 31173813,
+   "sha256": "ac87671af800ea04762b8424245fa8960bd1ba6aa21a8349d650889ee1beef93"
   },
   {
    "name": "airship.nf2",
-   "size": 39091927,
-   "sha256": "46f5a2ac9cc837e756d89a31a87872f66d00a26ae0cfcb12002c21b417a62037"
+   "size": 37679460,
+   "sha256": "0354f8e577ff0d81b43e4dbed00d69d3884d92a79d5851829aaef458b6bc0cbd"
   },
   {
    "name": "fungle.nf2",
@@ -28,8 +28,8 @@
   },
   {
    "name": "museum.nf2",
-   "size": 37608262,
-   "sha256": "93143cd91a4ddd66fe32aff8383626427d628b986a8272f4e268cca0faa4904c"
+   "size": 34799619,
+   "sha256": "3fffa6b838b2f326cbf211a0a72cd1d786987e896971656b2a811a2ac94be399"
   },
   {
    "name": "wald.nf2",
@@ -68,23 +68,23 @@
   },
   {
    "name": "amberhive.nf2",
-   "size": 35882108,
-   "sha256": "41af160a0a5decda0ebb97c982fdd3be79a581a1b944b98290f9784fc7789740"
+   "size": 35218370,
+   "sha256": "b24fc79cad93a93667676f4d4600ea99199f5c2741f4dfb9328116d52199a203"
   },
   {
    "name": "amberhive_2f.nf2",
-   "size": 37090989,
-   "sha256": "2b9c262d63f599eabe48c53eb70d7fc0b63c2ac5de247edefb62b0de61c2564b"
+   "size": 36372861,
+   "sha256": "1d3410c1050cbaced13e6b0ce386dc45d5b1255e6333343b068fa37af4892777"
   },
   {
    "name": "krampusmarket.nf2",
-   "size": 29128408,
-   "sha256": "dd2dbc5f93b4c78abd9a7807d3930835c3581007f49bc89da4d650488577eaae"
+   "size": 29568613,
+   "sha256": "5447c7a9f7953f1f003f0b4c4386eff154bf13ba78136b6963eaf3c6a4105ba6"
   },
   {
    "name": "glacier.nf2",
-   "size": 30553404,
-   "sha256": "b69eb5bc9396ba6aa9db0b5f2dc1c30160ce7840b52615958cf21f426d804272"
+   "size": 32327324,
+   "sha256": "a0d0f2d69133c4c42624e9cc7c42fe03355a56754504730c1ec7d4f5c58d826d"
   },
   {
    "name": "polarwinter.nf2",

@@ -1,80 +1,80 @@
 {
- "tag": "v7",
+ "tag": "v8",
  "files": [
   {
    "name": "skeld.nf2",
-   "size": 37659876,
-   "sha256": "6b32ad66540332b3c699adf8a063ad59afbd343efd9093c02a3c171f4710e4e1"
+   "size": 34393533,
+   "sha256": "15dd8645347bd5a6346938d53a98f91b2da1ec65e232c800a187da1d3c8555d4"
   },
   {
    "name": "mira.nf2",
-   "size": 33823397,
-   "sha256": "1422412bcbeb15d0850212c7e92d40360d76861c818312aec6572c47b369d2b5"
+   "size": 31460342,
+   "sha256": "6e016ad8b15bd4546ae518eb97aa7c2eb8ac57d1099d5843dda24d923643d109"
   },
   {
    "name": "polus.nf2",
-   "size": 31173813,
-   "sha256": "ac87671af800ea04762b8424245fa8960bd1ba6aa21a8349d650889ee1beef93"
+   "size": 27449380,
+   "sha256": "3e2825ce49b38c1b397c85c8049979e19ff0bf1f4022e24a7c00605e7fd57444"
   },
   {
    "name": "airship.nf2",
-   "size": 37679460,
-   "sha256": "0354f8e577ff0d81b43e4dbed00d69d3884d92a79d5851829aaef458b6bc0cbd"
+   "size": 35521600,
+   "sha256": "de035799fd26be1726149836f1fc89b028e9e56b9e475d83e8bfbd3a7afba778"
   },
   {
    "name": "fungle.nf2",
-   "size": 39432422,
-   "sha256": "efb1db3c1bca02acdfbbc7b35ee030299d77134ebda559f2106709de9344cc37"
+   "size": 34286952,
+   "sha256": "252b014179f4d9e9d2a94c890f1d318ad4216abb3e75cf098c4014ca7d041ebe"
   },
   {
    "name": "museum.nf2",
-   "size": 34799619,
-   "sha256": "3fffa6b838b2f326cbf211a0a72cd1d786987e896971656b2a811a2ac94be399"
+   "size": 31321132,
+   "sha256": "39bf6a6a66d0c483cb879c1af92a2e373176574767292baac34ef38e2da92c8f"
   },
   {
    "name": "wald.nf2",
-   "size": 30913502,
-   "sha256": "6a35bb93bdcce1ad2da8d9f9411d333f9112c071c625c06343a97e4dca46e7fe"
+   "size": 26909082,
+   "sha256": "55ebcaba686c58ae0ceb55349d7369084ec37bbdb406ab9cfd937c1c4234d12f"
   },
   {
    "name": "park.nf2",
-   "size": 30481112,
-   "sha256": "830ff3f54e1c4e560d968d295bce51c6ad5258887c4caa5bc59255fdf9cda1d7"
+   "size": 26766196,
+   "sha256": "b93e8c845c8b865fed6e69c3b75f3a959e2c1452ff8bb4adb933f590c89db2b2"
   },
   {
    "name": "graveyard.nf2",
-   "size": 39870741,
-   "sha256": "c126bc88c0d688c904d131bfd9422196712fbfc9903fae905a2e2f02de0dbaae"
+   "size": 35941228,
+   "sha256": "b4ea734ea6f7e982d4ba66b9c709e361c43a014be8ea30ee08c499853e5657c7"
   },
   {
    "name": "villa.nf2",
-   "size": 32606918,
-   "sha256": "2d13040460e3a6f1bb3b6e8c440bbf586a85ca56f69114eadea07e3ef5594471"
+   "size": 28693093,
+   "sha256": "932ad51b1ccfb57fae3d42008dea0b590171a09704d5d51b6f03ec41f76e4124"
   },
   {
    "name": "train.nf2",
-   "size": 19369391,
-   "sha256": "a7686f1935ca01d7219ddd54f1ccac202d078da171b46b8cf9f308b13fc14e0e"
+   "size": 17425734,
+   "sha256": "eb2d2c0f2499f54e921b6850f42d803ba30744fb06c80c3fc5f2f950d3c6557a"
   },
   {
    "name": "villa_large.nf2",
-   "size": 36969398,
-   "sha256": "40dcd3f44015c9353efeae49fbfdc4ad3b5cff11e21215afc8795f26160298d9"
+   "size": 32921001,
+   "sha256": "ae0e1085d2ed5b11c49764bf9513878445e01dc1abc975386ccbd904c70e79d4"
   },
   {
    "name": "wintermanor.nf2",
-   "size": 37298583,
-   "sha256": "1cb419d92410d3cbb5809a1ecf3bc6a34fd0adc142b884d7eaa9304b9a0ff6a3"
+   "size": 33139955,
+   "sha256": "00d3b20cd28e2ef20bb3c126322c7d1cd7b1926cdcad3199a82a20adc62d05c4"
   },
   {
    "name": "amberhive.nf2",
-   "size": 35218370,
-   "sha256": "b24fc79cad93a93667676f4d4600ea99199f5c2741f4dfb9328116d52199a203"
+   "size": 28265786,
+   "sha256": "d3debcd9b18530c158f918e7d41c9e933053d5556bc41455bfbb223835d39b7a"
   },
   {
    "name": "amberhive_2f.nf2",
-   "size": 36372861,
-   "sha256": "1d3410c1050cbaced13e6b0ce386dc45d5b1255e6333343b068fa37af4892777"
+   "size": 29713328,
+   "sha256": "429ac6fb435402000b3c27c6a40e5a01631a293dc505ebc5c4ea5539900fedde"
   },
   {
    "name": "krampusmarket.nf2",
@@ -83,13 +83,13 @@
   },
   {
    "name": "glacier.nf2",
-   "size": 32327324,
-   "sha256": "a0d0f2d69133c4c42624e9cc7c42fe03355a56754504730c1ec7d4f5c58d826d"
+   "size": 27236258,
+   "sha256": "1fa97e8e76dd09f72fde35c0793b30e7af7198139598587969b22436fa70294c"
   },
   {
    "name": "polarwinter.nf2",
-   "size": 21942079,
-   "sha256": "4aa0b20bf978938dbfcaaa94cf9a64fe6963d5bf1c277197ff647e226daedf02"
+   "size": 19939368,
+   "sha256": "24b98af8d234744b689b95b7d0b61ad9d302ae351f05de709fe908f494ff9fd8"
   }
  ]
 }
